@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Play a Game</title>
+</head>
+<body>
+    <h1>Click to Play a Small Game!</h1>
+    <a href="https://plays.org/game/snake/" target="_blank">
+        Play Snake Game
+    </a>
+</body>
+</html>
+🔗 What this does:
+
+It creates a web page with a heading and a clickable link.
+
+When you click the link, it opens the Snake game in a new tab (from plays.org).
+
+You can replace the URL (https://plays.org/game/snake/) with any other game URL you like. For example:
+
+"https://plays.org/game/tetris/"
+
+"https://plays.org/game/2048/"
+
+"https://www.coolmathgames.com/0-minecraft-classic"
